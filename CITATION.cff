@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "divisi: cloud bursting for C and C++"
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/burst-core/divisi"
+url: "https://burst-core.dev/divisi/"
+authors:
+  - family-names: Friedman
+    given-names: Scott
+abstract: >-
+  A C and C++ library in the burst family that runs a function over many
+  items on AWS ECS Fargate workers in the user's own AWS account, using
+  burst-core for provisioning, job orchestration and the worker supervisor.
+keywords:
+  - cloud bursting
+  - AWS
+  - ECS
+  - Fargate
+  - distributed computing
+  - C
+  - C++
